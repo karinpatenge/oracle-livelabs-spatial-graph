@@ -1353,10 +1353,9 @@
           "",
           "## Ideas for Further Analysis",
           "",
-          "- `PERSONALIZED_PAGERANK_SET`, seeded with all candidate victims from Step 3, ranks every computer by its relevance to the pivot as a whole.",
           "- `BELLMAN_FORD` from the beachhead to the computers with the highest PageRank reports the pivot's distance to the most critical computers. It needs a numeric edge property as edge length, which `auth_connected` does not have.",
           "",
-          "Check the parameter signatures of these `DBMS_OGA` functions for your database release before you use them."
+          "Check the parameter signature of this `DBMS_OGA` function for your database release before you use it."
         ],
         "selectedVisualization" : "html",
         "visualizationConfig" : null,
